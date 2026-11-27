@@ -36,7 +36,7 @@
 <br/><br/>
 
 ### 📝 Problem Solving 📝
-[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=mouse0429)](https://solved.ac/mouse0429)
+[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=devtato)](https://solved.ac/devtato)
 <br/><br/>
 
 </div>
